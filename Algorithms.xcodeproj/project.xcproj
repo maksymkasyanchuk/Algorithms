@@ -1,0 +1,21 @@
+{
+  "default-configuration": "Release",
+  "configurations": [
+    "Debug",
+    "Release",
+  ],
+  "localizations": {
+    "development": "en",
+    "supported": [
+      "Base",
+    ],
+  },
+  "files": [
+    { "kind": "folder", "path": "AlgorithmSolutions" },
+  ],
+  "build-settings": {
+    "DEVELOPMENT_TEAM": "FTB7JSL8PW",
+  },
+  "products-group": null,
+  "last-upgrade": "27.2",
+}
